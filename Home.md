@@ -1,1 +1,1 @@
-Welcome to the gemini_paper2slide wiki!
+Check the examples by the sidebar.
